@@ -1,4 +1,4 @@
-FROM alpine:3.20.3
+FROM alpine:3.23.4
 
 LABEL maintainer="simon@codeconductor.io"
 
